@@ -1,0 +1,1 @@
+window.addEventListener("message",e=>{if(e.source!==window||e.origin!==location.origin||e.data?.type!=="DSA_ACCEPTED")return;chrome.runtime.sendMessage(e.data).catch(console.error);});
