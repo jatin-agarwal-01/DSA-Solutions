@@ -40,4 +40,23 @@ The second copy starts at index `n`. Java writes each value at both `i` and `i +
 
 **Example:** `nums = [4, 7, 2]` → `[4, 7, 2, 4, 7, 2]`.
 
+## 1480. Running Sum of 1d Array
+
+[Problem statement on LeetCode](https://leetcode.com/problems/running-sum-of-1d-array/)
+
+Return an array where each entry gives the sum of all values up to and including that position.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [running_sum_of_1d_array.cpp](C%2B%2B/running_sum_of_1d_array.cpp) |
+| Java | [RunningSumOf1dArray.java](Java/RunningSumOf1dArray.java) |
+| Python | [running_sum_of_1d_array.py](Python/running_sum_of_1d_array.py) |
+
+Start with `total = 0`. Add each number to `total` and store the new total in `sums`. Each step needs just one addition, and the input stays unchanged.
+
+- **Time:** O(n)
+- **Space:** O(n) for the result, O(1) extra space
+
+**Example:** `nums = [4, -2, 0, 5]` → `[4, 2, 2, 7]`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
