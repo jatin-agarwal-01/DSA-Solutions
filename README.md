@@ -59,4 +59,23 @@ Start with `total = 0`. Add each number to `total` and store the new total in `s
 
 **Example:** `nums = [4, -2, 0, 5]` → `[4, 2, 2, 7]`.
 
+## 1672. Richest Customer Wealth
+
+[Problem statement on LeetCode](https://leetcode.com/problems/richest-customer-wealth/)
+
+Each row of `accounts` lists one customer's bank balances. Return the largest total held by any customer.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [richest_customer_wealth.cpp](C%2B%2B/richest_customer_wealth.cpp) |
+| Java | [RichestCustomerWealth.java](Java/RichestCustomerWealth.java) |
+| Python | [richest_customer_wealth.py](Python/richest_customer_wealth.py) |
+
+Sum each row separately and keep the largest sum seen so far. In the example below, the first customer has the largest single balance, but the second customer has more money overall.
+
+- **Time:** O(m × n) for m customers and n banks
+- **Space:** O(1) extra space
+
+**Example:** `accounts = [[9, 1], [6, 7]]` → `13`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
