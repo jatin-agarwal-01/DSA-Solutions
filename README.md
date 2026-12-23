@@ -78,4 +78,23 @@ Sum each row separately and keep the largest sum seen so far. In the example bel
 
 **Example:** `accounts = [[9, 1], [6, 7]]` → `13`.
 
+## 1431. Kids With the Greatest Number of Candies
+
+[Problem statement on LeetCode](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)
+
+For each child, decide whether giving them all the extra candies would put them in first place, including a tie.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [kids_with_the_greatest_number_of_candies.cpp](C%2B%2B/kids_with_the_greatest_number_of_candies.cpp) |
+| Java | [KidsWithTheGreatestNumberOfCandies.java](Java/KidsWithTheGreatestNumberOfCandies.java) |
+| Python | [kids_with_the_greatest_number_of_candies.py](Python/kids_with_the_greatest_number_of_candies.py) |
+
+Find the largest starting count once. Then compare each child's count plus `extraCandies` against that same maximum. The first child below reaches exactly 6, so the comparison uses `>=`.
+
+- **Time:** O(n)
+- **Space:** O(n) for the result, O(1) extra space
+
+**Example:** `candies = [4, 6, 3]`, `extraCandies = 2` → `[true, true, false]`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
