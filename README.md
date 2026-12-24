@@ -97,4 +97,23 @@ Find the largest starting count once. Then compare each child's count plus `extr
 
 **Example:** `candies = [4, 6, 3]`, `extraCandies = 2` → `[true, true, false]`.
 
+## 485. Max Consecutive Ones
+
+[Problem statement on LeetCode](https://leetcode.com/problems/max-consecutive-ones/)
+
+Find the length of the longest uninterrupted run of ones in a binary array.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [max_consecutive_ones.cpp](C%2B%2B/max_consecutive_ones.cpp) |
+| Java | [MaxConsecutiveOnes.java](Java/MaxConsecutiveOnes.java) |
+| Python | [max_consecutive_ones.py](Python/max_consecutive_ones.py) |
+
+Each `1` extends the current streak. A `0` resets the streak but leaves the longest run unchanged. Updating `longest` as the streak grows also counts a run that ends at the last element.
+
+- **Time:** O(n)
+- **Space:** O(1) extra space
+
+**Example:** `nums = [1, 0, 1, 1, 1, 1]` → `4`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
