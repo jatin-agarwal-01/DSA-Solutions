@@ -116,4 +116,23 @@ Each `1` extends the current streak. A `0` resets the streak but leaves the long
 
 **Example:** `nums = [1, 0, 1, 1, 1, 1]` → `4`.
 
+## 1295. Find Numbers with Even Number of Digits
+
+[Problem statement on LeetCode](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/)
+
+Count how many positive integers in `nums` have an even number of decimal digits.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [find_numbers_with_even_number_of_digits.cpp](C%2B%2B/find_numbers_with_even_number_of_digits.cpp) |
+| Java | [FindNumbersWithEvenNumberOfDigits.java](Java/FindNumbersWithEvenNumberOfDigits.java) |
+| Python | [find_numbers_with_even_number_of_digits.py](Python/find_numbers_with_even_number_of_digits.py) |
+
+Convert each number to a string and check whether its length is divisible by two. In the example below, both `15` and `1000` count because they have two and four digits respectively.
+
+- **Time:** O(n × d) for n numbers with at most d digits each
+- **Space:** O(d) for one temporary string
+
+**Example:** `nums = [8, 15, 200, 1000]` → `2`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
