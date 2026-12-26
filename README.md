@@ -135,4 +135,23 @@ Convert each number to a string and check whether its length is divisible by two
 
 **Example:** `nums = [8, 15, 200, 1000]` → `2`.
 
+## 1470. Shuffle the Array
+
+[Problem statement on LeetCode](https://leetcode.com/problems/shuffle-the-array/)
+
+Interleave the two equal halves of `nums`, starting with the first half. Keep the original order within each half.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [shuffle_the_array.cpp](C%2B%2B/shuffle_the_array.cpp) |
+| Java | [ShuffleTheArray.java](Java/ShuffleTheArray.java) |
+| Python | [shuffle_the_array.py](Python/shuffle_the_array.py) |
+
+The second half starts at index `n`. For every index `i` in the first half, place `nums[i]` and `nums[n + i]` next to each other in the result.
+
+- **Time:** O(n) for n pairs
+- **Space:** O(n) for the result, O(1) extra space
+
+**Example:** `nums = [4, 8, 3, 7]`, `n = 2` → `[4, 3, 8, 7]`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
