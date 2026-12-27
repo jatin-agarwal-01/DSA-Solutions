@@ -154,4 +154,23 @@ The second half starts at index `n`. For every index `i` in the first half, plac
 
 **Example:** `nums = [4, 8, 3, 7]`, `n = 2` → `[4, 3, 8, 7]`.
 
+## 1920. Build Array from Permutation
+
+[Problem statement on LeetCode](https://leetcode.com/problems/build-array-from-permutation/)
+
+Use each value in `nums` as an index into the same array. Collect the values at those indices in order.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [build_array_from_permutation.cpp](C%2B%2B/build_array_from_permutation.cpp) |
+| Java | [BuildArrayFromPermutation.java](Java/BuildArrayFromPermutation.java) |
+| Python | [build_array_from_permutation.py](Python/build_array_from_permutation.py) |
+
+For each position `i`, store `nums[nums[i]]` in a separate result array so later lookups still use the original values. In the example below, `nums[0]` is `2`, so the first output is `nums[2]`, which is `1`.
+
+- **Time:** O(n)
+- **Space:** O(n) for the result, O(1) extra space
+
+**Example:** `nums = [2, 0, 1]` → `[1, 2, 0]`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
