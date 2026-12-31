@@ -172,5 +172,24 @@ For each position `i`, store `nums[nums[i]]` in a separate result array so later
 - **Space:** O(n) for the result, O(1) extra space
 
 **Example:** `nums = [2, 0, 1]` → `[1, 2, 0]`.
+## 1732. Find the Highest Altitude
+
+[Problem statement on LeetCode](https://leetcode.com/problems/find-the-highest-altitude/)
+
+Starting at altitude 0, apply each net altitude change in `gain` and return the highest altitude reached.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [find_the_highest_altitude.cpp](C%2B%2B/find_the_highest_altitude.cpp) |
+| Java | [FindTheHighestAltitude.java](Java/FindTheHighestAltitude.java) |
+| Python | [find_the_highest_altitude.py](Python/find_the_highest_altitude.py) |
+
+Keep a running altitude and update the highest value after every change. Initializing the highest altitude to 0 also handles routes that never rise above the starting point.
+
+- **Time:** O(n)
+- **Space:** O(1) extra space
+
+**Example:** `gain = [-5, 1, 5, 0, -7]` → `1`.
+
 
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
