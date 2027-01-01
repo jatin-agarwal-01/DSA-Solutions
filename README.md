@@ -192,4 +192,23 @@ Keep a running altitude and update the highest value after every change. Initial
 **Example:** `gain = [-5, 1, 5, 0, -7]` → `1`.
 
 
+## 121. Best Time to Buy and Sell Stock
+
+[Problem statement on LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
+
+Given daily stock prices, choose one day to buy and a later day to sell. Return the largest possible profit, or 0 if no profitable transaction exists.
+
+| Language | Solution |
+| --- | --- |
+| C++ | [best_time_to_buy_and_sell_stock.cpp](C%2B%2B/best_time_to_buy_and_sell_stock.cpp) |
+| Java | [BestTimeToBuyAndSellStock.java](Java/BestTimeToBuyAndSellStock.java) |
+| Python | [best_time_to_buy_and_sell_stock.py](Python/best_time_to_buy_and_sell_stock.py) |
+
+Track the lowest price seen so far. At each later price, calculate the profit from buying at that minimum and update the best profit. Then update the minimum for future selling days.
+
+- **Time:** O(n)
+- **Space:** O(1) extra space
+
+**Example:** `prices = [7, 1, 5, 3, 6, 4]` → `5`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
