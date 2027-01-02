@@ -211,4 +211,23 @@ Track the lowest price seen so far. At each later price, calculate the profit fr
 
 **Example:** `prices = [7, 1, 5, 3, 6, 4]` → `5`.
 
+## 1108. Defanging an IP Address
+
+[Problem statement on LeetCode](https://leetcode.com/problems/defanging-an-ip-address/)
+
+Replace every period in a valid IPv4 address with the string "[.]".
+
+| Language | Solution |
+| --- | --- |
+| C++ | [defanging_an_ip_address.cpp](C%2B%2B/defanging_an_ip_address.cpp) |
+| Java | [DefangingAnIPAddress.java](Java/DefangingAnIPAddress.java) |
+| Python | [defanging_an_ip_address.py](Python/defanging_an_ip_address.py) |
+
+Scan the address once and append "[.]" whenever a period is found; copy every other character unchanged.
+
+- **Time:** O(n), where n is the address length
+- **Space:** O(n) for the returned string
+
+**Example:** `address = "1.1.1.1"` → `"1[.]1[.]1[.]1"`.
+
 Each file contains a LeetCode-ready `Solution` class. Copy it into the editor for the corresponding language to run it there.
